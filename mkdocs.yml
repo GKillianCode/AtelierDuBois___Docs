@@ -1,0 +1,22 @@
+site_name: Atelier Du Bois - Documentation
+theme:
+  name: material
+nav:
+  - Accueil: index.md
+  - Architecture Technique:
+      - Vue d'ensemble: architecture/backend.md
+      - Refactoring & Patterns: architecture/refactoring-patterns.md
+      - Flux de Requête (RequestMapper): architecture/request-handling.md
+      - Sécurité & JWT: architecture/security.md
+  - Journal de Bord (Devlogs):
+      - "Introduction": devlogs/index.md
+      - "Devlogs 1 : Fondations & Pagination": devlogs/01-fondations.md
+      - "Devlogs 2 : Ratings & Premiers Tests": devlogs/02-ratings-et-tests.md
+      - "Devlogs 3 : Le Grand Refacto (Managers/Mappers)": devlogs/03-le-grand-refacto.md
+      - "Devlogs 3.3 : IA Workflow": devlogs/03-3-ia-workflow.md
+      - "Devlogs 4 : Logique d'Expédition (Shipments)": devlogs/04-logic-shipments.md
+      - "Devlogs 5 : Recherche unaccent & Multi-transporteurs": devlogs/05-search-and-carriers.md
+  - Guide d'Installation:
+      - "Introduction": installation/guide-installation.md
+      - "Installation du Backend": installation/installation-backend.md
+      - "Installation du Frontend": installation/installation-frontend.md
