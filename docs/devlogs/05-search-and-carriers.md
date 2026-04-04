@@ -1,4 +1,4 @@
-# Devlog #5 : Filtrage avancé, Normalisation et Stratégie Multi-Transporteurs
+# Devlog #5 : Filtrage avancé
 
 **Focus :** Expérience utilisateur (UX) via la recherche robuste et architecture flexible pour la logistique.
 
@@ -18,13 +18,6 @@ Pour que la base de données ignore les accents lors du `LIKE`, j'ai :
 Mon Manager effectue un second filtrage pour nettoyer la collection d'items retournée. PHP étant sensible aux accents par défaut, j'ai utilisé `transliterator_transliterate` avec la règle `Any-Latin; Latin-ASCII; Lower()`.
 
 > **Résultat :** Une recherche totalement agnostique de la casse et des accents, tant en SQL qu'en mémoire.
-
-## 🚚 Architecture Multi-Transporteurs (Carriers)
-
-Le système de suivi de commande a été pensé pour l'extensibilité.
-
-- **Modèle abstrait :** Utilisation d'un modèle de données permettant de lier une expédition à différents prestataires (La Poste, DPD, Mondial Relay).
-- **Numéro de suivi :** Chaque transporteur possède sa propre logique de génération/validation de tracking, isolée dans le système.
 
 ## 🤖 Pilotage de l'IA pour le Frontend
 
