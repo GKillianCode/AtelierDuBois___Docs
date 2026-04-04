@@ -64,7 +64,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#devlog-5-filtrage-avance-normalisation-et-strategie-multi-transporteurs" class="md-skip">
+        <a href="#devlog-5-filtrage-avance" class="md-skip">
           Skip to content
         </a>
       
@@ -705,17 +705,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#architecture-multi-transporteurs-carriers" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🚚 Architecture Multi-Transporteurs (Carriers)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#pilotage-de-lia-pour-le-frontend" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -946,17 +935,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#architecture-multi-transporteurs-carriers" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        🚚 Architecture Multi-Transporteurs (Carriers)
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#pilotage-de-lia-pour-le-frontend" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -984,7 +962,7 @@
 
 
 
-<h1 id="devlog-5-filtrage-avance-normalisation-et-strategie-multi-transporteurs">Devlog #5 : Filtrage avancé, Normalisation et Stratégie Multi-Transporteurs</h1>
+<h1 id="devlog-5-filtrage-avance">Devlog #5 : Filtrage avancé</h1>
 <p><strong>Focus :</strong> Expérience utilisateur (UX) via la recherche robuste et architecture flexible pour la logistique.</p>
 <h2 id="le-defi-de-la-recherche-accents-et-normalisation">🔍 Le défi de la recherche : Accents et Normalisation</h2>
 <p>Lors de l'implémentation du filtrage des commandes, j'ai été confronté à l'inconsistance des saisies (ex: "Boîte" vs "Boite"). Pour garantir une recherche fiable, j'ai mis en place une solution à deux niveaux :</p>
@@ -999,12 +977,6 @@
 <blockquote>
 <p><strong>Résultat :</strong> Une recherche totalement agnostique de la casse et des accents, tant en SQL qu'en mémoire.</p>
 </blockquote>
-<h2 id="architecture-multi-transporteurs-carriers">🚚 Architecture Multi-Transporteurs (Carriers)</h2>
-<p>Le système de suivi de commande a été pensé pour l'extensibilité.</p>
-<ul>
-<li><strong>Modèle abstrait :</strong> Utilisation d'un modèle de données permettant de lier une expédition à différents prestataires (La Poste, DPD, Mondial Relay).</li>
-<li><strong>Numéro de suivi :</strong> Chaque transporteur possède sa propre logique de génération/validation de tracking, isolée dans le système.</li>
-</ul>
 <h2 id="pilotage-de-lia-pour-le-frontend">🤖 Pilotage de l'IA pour le Frontend</h2>
 <p>Bien que mon cœur de métier soit le <strong>Backend Symfony</strong>, j'utilise l'IA pour générer les interfaces statiques en <strong>Vue.js</strong>.</p>
 <p><strong>Ma méthodologie de "Prompt Engineering" :</strong>
