@@ -381,6 +381,34 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#factory-des-expediteurs-carriers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Factory des Expéditeurs (Carriers)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Factory des Expéditeurs (Carriers)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fonctionnement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonctionnement
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -696,6 +724,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../devlogs/06-factory-statuses-bruno/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Devlogs 6 : Factory, gestion des statuts et passage à l'application Bruno
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -834,6 +890,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../installation/api-collection/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Api Collections
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -889,6 +973,34 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#factory-des-expediteurs-carriers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Factory des Expéditeurs (Carriers)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Factory des Expéditeurs (Carriers)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#fonctionnement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fonctionnement
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -917,6 +1029,16 @@
 </ul>
 <h2 id="pourquoi-ce-choix">🧠 Pourquoi ce choix ?</h2>
 <p>Cette structure réduit drastiquement la <strong>dette technique</strong>. En séparant les responsabilités, chaque classe devient plus courte, plus lisible et, surtout, beaucoup plus simple à tester unitairement.</p>
+<hr />
+<h2 id="factory-des-expediteurs-carriers">Factory des Expéditeurs (Carriers)</h2>
+<p>Pour gérer les différents transporteurs sans répéter de la logique, j'ai mis en place une Factory.</p>
+<h3 id="fonctionnement">Fonctionnement</h3>
+<p>On utilise un champ <code>technical_name</code> en base de données (table <code>carrier</code>) qui est mappé sur un <strong>Enum</strong> PHP. Cela permet de centraliser la logique de création :</p>
+<ol>
+<li>La table <code>carrier</code> contient le nom technique (ex: <code>la_poste</code>).</li>
+<li>Le backend utilise ce nom pour instancier la bonne logique via la Factory.</li>
+<li>Le principe <strong>DRY</strong> est respecté car toute la gestion des transporteurs passe par ce point unique.</li>
+</ol>
 
 
 
