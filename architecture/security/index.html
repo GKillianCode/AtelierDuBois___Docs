@@ -12,7 +12,7 @@
         <link rel="prev" href="../request-handling/">
       
       
-        <link rel="next" href="../../devlogs/">
+        <link rel="next" href="../business-rules/">
       
       
         
@@ -28,6 +28,9 @@
     
     
       <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -55,7 +58,14 @@
   </head>
   
   
-    <body dir="ltr">
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="orange">
   
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
@@ -76,9 +86,7 @@
     
       
 
-  
-
-<header class="md-header md-header--shadow" data-md-component="header">
+<header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
     <a href="../.." title="Atelier Du Bois - Documentation" class="md-header__button md-logo" aria-label="Atelier Du Bois - Documentation" data-md-component="logo">
       
@@ -106,6 +114,32 @@
         </div>
       </div>
     </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="orange"  aria-label="Passer en mode sombre"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Passer en mode sombre" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="brown" data-md-color-accent="orange"  aria-label="Passer en mode clair"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Passer en mode clair" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
     
     
       <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
@@ -162,6 +196,96 @@
       
         
           
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Accueil
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../backend/" class="md-tabs__link">
+          
+  
+  
+  Architecture Technique
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../devlogs/" class="md-tabs__link">
+          
+  
+  
+  Journal de Bord (Devlogs)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../installation/guide-installation/" class="md-tabs__link">
+          
+  
+  
+  Guide d'Installation
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
         
       
       <main class="md-main" data-md-component="main">
@@ -175,8 +299,10 @@
                     
 
 
+  
 
-<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
     <a href="../.." title="Atelier Du Bois - Documentation" class="md-nav__button md-logo" aria-label="Atelier Du Bois - Documentation" data-md-component="logo">
       
@@ -228,15 +354,23 @@
     
     
     
+      
+        
+        
+      
+      
+        
+      
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
             
   
   
@@ -424,16 +558,72 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#autorisations-voters" class="md-nav__link">
+    <nav class="md-nav" aria-label="🔑 JWT (JSON Web Token)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flux-dauthentification" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🛡️ Autorisations (Voters)
+        Flux d'authentification
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuration-des-zones-firewall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuration des zones Firewall
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#autorisations-granulaires-voters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ Autorisations Granulaires (Voters)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛡️ Autorisations Granulaires (Voters)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#segmentation-des-acteurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Segmentation des acteurs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exemple-ordervoter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exemple : OrderVoter
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -441,6 +631,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../business-rules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Règles Métier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -462,6 +680,11 @@
     
     
     
+    
+      
+      
+        
+      
     
     
     <li class="md-nav__item md-nav__item--nested">
@@ -724,6 +947,62 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../devlogs/07-order-history-phpstan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Devlogs 7 : Historique des Commandes, PHPStan et Documentation Métier
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../devlogs/08-ia-features-comments/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Devlogs 8 : Génération de Features par l'IA et CRUD des Commentaires
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -740,6 +1019,11 @@
     
     
     
+    
+      
+      
+        
+      
     
     
     <li class="md-nav__item md-nav__item--nested">
@@ -932,16 +1216,72 @@
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#autorisations-voters" class="md-nav__link">
+    <nav class="md-nav" aria-label="🔑 JWT (JSON Web Token)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flux-dauthentification" class="md-nav__link">
     <span class="md-ellipsis">
       
-        🛡️ Autorisations (Voters)
+        Flux d'authentification
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#configuration-des-zones-firewall" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Configuration des zones Firewall
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#autorisations-granulaires-voters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🛡️ Autorisations Granulaires (Voters)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🛡️ Autorisations Granulaires (Voters)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#segmentation-des-acteurs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Segmentation des acteurs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exemple-ordervoter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exemple : OrderVoter
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -964,15 +1304,98 @@
 
 <h1 id="securite-authentification">Sécurité &amp; Authentification</h1>
 <h2 id="jwt-json-web-token">🔑 JWT (JSON Web Token)</h2>
-<p>L'authentification est gérée via <code>LexikJWTAuthenticationBundle</code>.</p>
-<ol>
-<li>Le client s'authentifie sur <code>/api/login_check</code>.</li>
-<li>Le serveur génère un jeton signé.</li>
-<li>Le client transmet le jeton dans le header <code>Authorization: Bearer</code>.</li>
-</ol>
-<h2 id="autorisations-voters">🛡️ Autorisations (Voters)</h2>
-<p>Au-delà de l'authentification, j'utilise des <strong>Voters Symfony</strong> pour une gestion granulaire des droits.
-Exemple : Un utilisateur ne peut modifier que ses propres commandes (<code>OrderVoter</code>), ou l'accès aux stocks est réservé aux rôles spécifiques.</p>
+<p>L'authentification est gérée via <code>LexikJWTAuthenticationBundle</code>. Les routes sont segmentées en deux zones via le firewall Symfony : une zone <strong>publique</strong> (catalogue, recherche) et une zone <strong>sécurisée</strong> (commandes, profil, administration).</p>
+<h3 id="flux-dauthentification">Flux d'authentification</h3>
+<pre class="mermaid"><code>sequenceDiagram
+    participant C as Client
+    participant API as API Symfony
+    participant DB as PostgreSQL
+
+    C-&gt;&gt;API: POST /api/v1/login_check&lt;br/&gt;{ email, password }
+    API-&gt;&gt;DB: Vérifie les credentials (bcrypt)
+    DB--&gt;&gt;API: User entity
+    API--&gt;&gt;C: 200 OK { token: "eyJ..." }
+
+    Note over C,API: Requêtes authentifiées suivantes
+
+    C-&gt;&gt;API: GET /api/v1/orders&lt;br/&gt;Authorization: Bearer eyJ...
+    API-&gt;&gt;API: Vérifie la signature JWT&lt;br/&gt;et l'expiration du token
+    API--&gt;&gt;C: 200 OK + données JSON</code></pre>
+<h3 id="configuration-des-zones-firewall">Configuration des zones Firewall</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Zone</th>
+<th style="text-align: left;">Pattern</th>
+<th style="text-align: left;">Accès</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>api_public</code></td>
+<td style="text-align: left;"><code>/api/v1/products</code>, <code>/api/v1/categories</code></td>
+<td style="text-align: left;">Anonyme</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>api_secured</code></td>
+<td style="text-align: left;"><code>/api/v1/orders</code>, <code>/api/v1/admin/**</code></td>
+<td style="text-align: left;">Token JWT requis</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="autorisations-granulaires-voters">🛡️ Autorisations Granulaires (Voters)</h2>
+<p>La hiérarchie de rôles classique (<code>ROLE_USER</code>, <code>ROLE_ADMIN</code>) est insuffisante pour modéliser des règles métier complexes. Les <strong>Voters Symfony</strong> permettent d'exprimer ces règles directement en code, de manière explicite et testable.</p>
+<h3 id="segmentation-des-acteurs">Segmentation des acteurs</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Type d'acteur</th>
+<th style="text-align: left;">Rôle Symfony</th>
+<th style="text-align: left;">Périmètre d'accès</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>CUSTOMER</code></td>
+<td style="text-align: left;"><code>ROLE_CUSTOMER</code></td>
+<td style="text-align: left;">Tunnel de commande, ses propres commandes, ses avis</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>INTERNAL</code></td>
+<td style="text-align: left;"><code>ROLE_INTERNAL</code></td>
+<td style="text-align: left;">Consultation des stocks, gestion des expéditions</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ADMIN</code></td>
+<td style="text-align: left;"><code>ROLE_ADMIN</code></td>
+<td style="text-align: left;">Accès total : catalogue, utilisateurs, transporteurs</td>
+</tr>
+</tbody>
+</table>
+<h3 id="exemple-ordervoter">Exemple : <code>OrderVoter</code></h3>
+<p>Un utilisateur authentifié ne peut accéder qu'à <strong>ses propres</strong> commandes. Le <code>RoleHierarchy</code> seul ne peut pas exprimer cette règle — c'est le rôle du Voter :</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="x">protected function voteOnAttribute(string $attribute, mixed $subject, TokenInterface $token): bool</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="x">{</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="x">    /** @var User $user */</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="x">    $user = $token-&gt;getUser();</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="x">    // Seul un profil CUSTOMER peut créer une commande</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="x">    if ($attribute === self::CREATE) {</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="x">        return in_array(&#39;ROLE_CUSTOMER&#39;, $user-&gt;getRoles());</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="x">    }</span>
+<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
+<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="x">    // Un utilisateur ne peut consulter QUE ses propres commandes</span>
+<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="x">    if ($attribute === self::VIEW) {</span>
+<a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="x">        return $subject-&gt;getCustomer()-&gt;getId() === $user-&gt;getId();</span>
+<a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="x">    }</span>
+<a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+<a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="x">    return false;</span>
+<a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a><span class="x">}</span>
+</code></pre></div>
+<blockquote>
+<p><strong>Avantage :</strong> La règle métier est <strong>co-localisée</strong> avec la ressource concernée (<code>OrderVoter</code> ↔ <code>Order</code>). Elle est lisible, explicite et testable unitairement sans contexte HTTP.</p>
+</blockquote>
 
 
 
@@ -990,8 +1413,16 @@ Exemple : Un utilisateur ne peut modifier que ses propres commandes (<code>Order
             </div>
           
           
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
         
       </main>
       
@@ -1022,7 +1453,7 @@ Exemple : Un utilisateur ne peut modifier que ses propres commandes (<code>Order
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
